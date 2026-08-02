@@ -69,14 +69,6 @@
     # Languages / toolchains
     gcc15
     gdb
-    lld
-    binutils
-    clang
-    clang-tools
-    llvmPackages_20.libllvm
-    libcxx
-    libgcc
-    glibc
     gnumake
     cmake
     ninja
@@ -85,9 +77,6 @@
     bear
     onetbb
     openocd
-    gcc-arm-embedded
-    pkgsCross.riscv64.buildPackages.gcc
-    pkgsCross.riscv64.buildPackages.binutils
     qemu
 
     haskell-language-server

@@ -34,7 +34,7 @@
     rofi
     dunst
     picom
-    pywal
+    pywal16
     feh
     cava
     fontconfig

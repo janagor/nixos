@@ -1,5 +1,5 @@
 {
-  description = "NixOS configuration for jg";
+  description = "Dotfiles and NixOS configuration";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
@@ -23,7 +23,7 @@
     {
       nixosConfigurations.jg = nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
-        specialArgs = { inherit inputs; };
+        specialArgs = { inherit inputs self; };
         modules = [
           ./hosts/jg
 
@@ -32,11 +32,11 @@
             home-manager = {
               useGlobalPkgs = true;
               useUserPackages = true;
-              extraSpecialArgs = { inherit inputs; };
+              extraSpecialArgs = { inherit inputs self; };
               sharedModules = [
                 inputs.nix-doom-emacs-unstraightened.homeModule
               ];
-              users.janagorski = import ./home/janagorski;
+              users.janagorski = import ./users/janagorski;
             };
           }
         ];

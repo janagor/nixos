@@ -1,6 +1,8 @@
 { pkgs, ... }:
 
 {
+  # User-facing packages. Program-specific tools (e.g. stylua) live in that
+  # program's module under modules/home/.
   home.packages = with pkgs; [
     # CLI / shell
     tree
@@ -13,8 +15,6 @@
     tldr
     btop
     lazygit
-    tmux
-    neovim
     zsh
     zplug
     cacert
@@ -26,8 +26,6 @@
     brightnessctl
     bluetui
     speedread
-    stylua
-    lua-language-server
     statix
 
     # Terminals / WM helpers

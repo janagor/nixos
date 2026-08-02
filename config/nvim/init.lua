@@ -1,0 +1,2 @@
+-- Neovim config lives here (this repo's config/nvim → ~/.config/nvim).
+-- Add init.lua / lua/ etc. as usual; home-manager links the whole tree.

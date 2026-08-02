@@ -7,6 +7,7 @@
     ../../modules/home/direnv.nix
     ../../modules/home/doom-emacs.nix
     ../../modules/home/firefox.nix
+    ../../modules/home/ghostty.nix
     ../../modules/home/neovim.nix
     ../../modules/home/packages.nix
     ../../modules/home/shell.nix

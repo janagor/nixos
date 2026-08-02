@@ -29,7 +29,6 @@
     statix
 
     # Terminals / WM helpers
-    ghostty
     kitty
     alacritty
     rofi

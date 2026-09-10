@@ -62,6 +62,7 @@
     intel-gpu-tools
     steam-tui
     perf
+    flameshot
 
     # Languages / toolchains
     gcc15

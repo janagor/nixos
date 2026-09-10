@@ -1,4 +1,4 @@
-theme="/home/janagorski/.cache/wal/colors-ghostty"
+theme = Catppuccin Latte
 
 font-size=23
 window-decoration=false

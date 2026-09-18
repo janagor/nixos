@@ -14,6 +14,7 @@
     ./packages.nix
     ./power.nix
     ./steam.nix
+    ./teamviewer.nix
     ./users.nix
   ];
 }

@@ -32,6 +32,7 @@
             home-manager = {
               useGlobalPkgs = true;
               useUserPackages = true;
+              backupFileExtension = "backup";
               extraSpecialArgs = { inherit inputs self; };
               sharedModules = [
                 inputs.nix-doom-emacs-unstraightened.homeModule

@@ -22,6 +22,8 @@
     profiles.default = {
       id = 0;
       isDefault = true;
+      # Keep the existing on-disk profile instead of creating a new empty one.
+      path = "7k5jf767.default";
       search = {
         default = "ddg";
         privateDefault = "ddg";

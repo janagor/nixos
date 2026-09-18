@@ -41,6 +41,7 @@
 
     # Editors / browsers / mail
     code-cursor
+    codex
     thunderbird
     zathura
     libreoffice

@@ -19,5 +19,18 @@
         };
       };
     };
+    profiles.default = {
+      id = 0;
+      isDefault = true;
+      search = {
+        default = "ddg";
+        privateDefault = "ddg";
+        force = true;
+        order = [
+          "ddg"
+          "google"
+        ];
+      };
+    };
   };
 }

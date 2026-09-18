@@ -92,7 +92,6 @@
     nodejs_latest
 
     # Misc apps
-    android-studio
     ghidra
   ];
 }

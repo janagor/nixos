@@ -1,5 +1,12 @@
-{ pkgs, ... }:
+{
+  pkgs,
+  inputs,
+  ...
+}:
 
+let
+  unstablePkgs = inputs.nixpkgs-unstable.legacyPackages.${pkgs.system};
+in
 {
   # System-scoped tools and libraries that belong on the host rather than
   # in a single user's profile (linking, containers, graphics stacks).
@@ -14,7 +21,7 @@
     docker-compose
     docker-buildx
 
-    mesa
+    unstablePkgs.mesa
     vulkan-tools
     vulkan-loader
     vulkan-headers

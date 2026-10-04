@@ -1,5 +1,12 @@
-{ pkgs, ... }:
+{
+  pkgs,
+  inputs,
+  ...
+}:
 
+let
+  unstablePkgs = inputs.nixpkgs-unstable.legacyPackages.${pkgs.system};
+in
 {
   # User-facing packages. Program-specific tools (e.g. stylua) live in that
   # program's module under modules/home/.
@@ -41,7 +48,7 @@
 
     # Editors / browsers / mail
     code-cursor
-    codex
+    unstablePkgs.codex
     thunderbird
     zathura
     libreoffice

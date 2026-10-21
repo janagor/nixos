@@ -16,6 +16,12 @@
         dontUsePytestCheck = true;
       });
     };
+    windowManager.xmonad = {
+      enable = true;
+      enableContribAndExtras = true;
+      extraPackages = hp: [ hp.X11 ];
+      config = builtins.readFile ../../config/xmonad/xmonad.hs;
+    };
   };
 
   services.libinput.enable = true;

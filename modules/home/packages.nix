@@ -30,6 +30,7 @@ in
     xclip
     expect
     pamixer
+    playerctl
     brightnessctl
     bluetui
     speedread

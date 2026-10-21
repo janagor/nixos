@@ -4,10 +4,6 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
-    forticlient-nixos = {
-      url = "github:jplana/forticlient-nixos";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
 
     home-manager = {
       url = "github:nix-community/home-manager/release-26.05";
@@ -31,7 +27,6 @@
         specialArgs = { inherit inputs self; };
         modules = [
           ./hosts/jg
-          inputs.forticlient-nixos.nixosModules.forticlient
 
           home-manager.nixosModules.home-manager
           {

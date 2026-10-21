@@ -37,6 +37,10 @@ in
     libxinerama
     libxcb
     libxkbcommon
+    # FFmpeg libraries and headers/pkg-config files for libavformat,
+    # libavcodec, and libavutil.
+    ffmpeg-full.lib
+    ffmpeg-full.dev
 
     man-db
     man-pages

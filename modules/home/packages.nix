@@ -15,6 +15,8 @@ in
     tree
     gh
     kubectl
+    minikube
+    kind
     fd
     fzf
     ripgrep

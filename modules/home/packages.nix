@@ -14,6 +14,7 @@ in
     # CLI / shell
     tree
     gh
+    kubectl
     fd
     fzf
     ripgrep

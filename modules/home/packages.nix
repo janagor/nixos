@@ -20,6 +20,8 @@ in
     fd
     fzf
     ripgrep
+    jq
+    yq-go
     coreutils
     zoxide
     tldr

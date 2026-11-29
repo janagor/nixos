@@ -9,3 +9,11 @@
 
 -- Register plain-mode defaults / VeryLazy auto-enter.
 require("config.plain")
+
+-- Rust colorcolumn (idiomatic 120-column guideline).
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = "rust",
+  callback = function()
+    vim.opt_local.colorcolumn = "120"
+  end,
+})

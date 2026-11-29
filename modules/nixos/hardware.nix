@@ -2,12 +2,18 @@
 
 let
   unstablePkgs = inputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system};
-  # Rebuild the 26.2.5 source with the stable toolchain: the unstable
-  # binary needs GLIBC_2.43, while this system provides GLIBC_2.42.
-  mesaFromUnstableSource = mesa: mesa.overrideAttrs (_: {
-    version = unstablePkgs.mesa.version;
-    src = unstablePkgs.mesa.src;
-  });
+  # Build the unstable Mesa recipe with the stable system toolchain so its
+  # drivers can be loaded by programs using this system's glibc.
+  mesaFromUnstable = packageSet:
+    packageSet.callPackage (inputs.nixpkgs-unstable + "/pkgs/development/libraries/mesa") {
+      mesa-libclc = packageSet.callPackage
+        (inputs.nixpkgs-unstable + "/pkgs/by-name/me/mesa-libclc/package.nix")
+        { };
+      venus-protocol = packageSet.callPackage
+        (inputs.nixpkgs-unstable + "/pkgs/by-name/ve/venus-protocol/package.nix")
+        { };
+      wayland-protocols = unstablePkgs.wayland-protocols;
+    };
 in
 {
   hardware.bluetooth = {
@@ -20,7 +26,7 @@ in
   hardware.graphics = {
     enable = true;
     enable32Bit = true;
-    package = mesaFromUnstableSource pkgs.mesa;
-    package32 = mesaFromUnstableSource pkgs.pkgsi686Linux.mesa;
+    package = mesaFromUnstable pkgs;
+    package32 = mesaFromUnstable pkgs.pkgsi686Linux;
   };
 }

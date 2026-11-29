@@ -6,7 +6,7 @@ vim.o.exrc = true
 
 -- Global plain mode defaults (see lua/config/plain.lua)
 vim.g.plain = {
-  enable = true, -- start Neovim in plain mode
-  syntax = false, -- treesitter + legacy syntax highlighting
-  lint = false, -- diagnostics / linters (+ disable LSP)
+  enable = false, -- start Neovim in plain mode
+  syntax = true, -- treesitter + legacy syntax highlighting
+  lint = true, -- diagnostics / linters (+ disable LSP)
 }
